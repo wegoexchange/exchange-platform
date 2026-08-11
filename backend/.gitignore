@@ -1,0 +1,19 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/src/generated/prisma
+logs/
+data/
+*.log
+node_modules/
+dist/
+coverage/
+cache/
+out/
+broadcast/
+.env.*
+!.env.example
+*.log
+.DS_Store
+.idea/

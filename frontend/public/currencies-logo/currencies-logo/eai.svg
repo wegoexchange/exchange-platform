@@ -1,0 +1,12 @@
+<svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 12.0625C0 5.43508 5.37258 0.0625 12 0.0625V0.0625C18.6274 0.0625 24 5.43508 24 12.0625V12.0625C24 18.6899 18.6274 24.0625 12 24.0625V24.0625C5.37258 24.0625 0 18.6899 0 12.0625V12.0625Z" fill="#010101"/>
+<path d="M6.58984 11.957V17.4648H11.2499M6.58984 11.957V6.44922H11.556M6.58984 11.957L17.629 6.44922H11.556M6.58984 11.957L17.4407 17.4648H11.2499M6.58984 11.957H14.7102M6.58984 11.957L11.556 6.44922M6.58984 11.957L11.2499 17.4648" stroke="white" stroke-width="0.5"/>
+<circle cx="6.61133" cy="6.70117" r="1.26172" fill="black" stroke="white" stroke-width="0.5"/>
+<circle cx="11.2305" cy="6.70117" r="1.26172" fill="black" stroke="white" stroke-width="0.5"/>
+<circle cx="17.3887" cy="6.70117" r="1.26172" fill="black" stroke="white" stroke-width="0.5"/>
+<circle cx="6.61133" cy="12.0586" r="1.26172" fill="black" stroke="white" stroke-width="0.5"/>
+<circle cx="14.6875" cy="12.0586" r="1.26172" fill="black" stroke="white" stroke-width="0.5"/>
+<circle cx="6.61133" cy="17.4238" r="1.26172" fill="black" stroke="white" stroke-width="0.5"/>
+<circle cx="11.2305" cy="17.4238" r="1.26172" fill="black" stroke="white" stroke-width="0.5"/>
+<circle cx="17.3887" cy="17.4238" r="1.26172" fill="black" stroke="white" stroke-width="0.5"/>
+</svg>

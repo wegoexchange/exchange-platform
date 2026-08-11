@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3517_3083)">
+<path d="M24 12C24 5.37258 18.6274 0 12 0C5.37258 0 0 5.37258 0 12C0 18.6274 5.37258 24 12 24C18.6274 24 24 18.6274 24 12Z" fill="url(#paint0_angular_3517_3083)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3 8H4.68576V10.6012H3V8ZM10.5931 13.9953L6.66556 16.2488L4.68576 15.1131V10.6049L6.66556 9.46994L10.5931 11.7234V13.9953ZM9.20753 12.8596L6.36947 11.2321L6.37151 14.4867L9.20753 12.8596ZM15.6504 10.4363L13.2012 11.9675V15.9897H11.5175V10.9979L13.963 9.46994L15.6504 10.4363ZM21 9.72866V11.4019L18.9508 11.4023L16.698 12.8596L18.9504 14.3165H21V15.9897H18.4995L15.3103 13.9953V11.7234L18.4995 9.72866H21Z" fill="white"/>
+</g>
+<defs>
+<radialGradient id="paint0_angular_3517_3083" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(12 12) rotate(90) scale(12)">
+<stop offset="0.0730039" stop-color="#D09EC9"/>
+<stop offset="0.245" stop-color="#6DBACA"/>
+<stop offset="0.449539" stop-color="#4462AA"/>
+<stop offset="0.623484" stop-color="#6A3069"/>
+<stop offset="0.817513" stop-color="#CE9560"/>
+<stop offset="0.942429" stop-color="#D2CC9F"/>
+</radialGradient>
+<clipPath id="clip0_3517_3083">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>

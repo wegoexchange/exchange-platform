@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 64" role="img" aria-label="Bridgers">
+  <rect width="236" height="64" rx="14" fill="none"/>
+  <path d="M18 18h29c8.5 0 13.5 4.1 13.5 10.8 0 4.8-2.6 8.1-7.8 9.8 3.7 1.1 6.2 3.6 7.1 7.4H41.5c-1-2.8-3.2-4.2-6.4-4.2H18V18Zm17.8 15.8c4.4 0 6.5-1.5 6.5-4.5 0-2.6-2-4-6.1-4H30v8.5h5.8Z" fill="#F8FAFC"/>
+  <path d="M15 53c3.2-12 12.6-19.2 26.4-19.2h25.8c-3.1 12-12.3 19.2-26.2 19.2H15Z" fill="#A463FF"/>
+  <text x="76" y="42" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing=".3">BRIDGERS</text>
+</svg>

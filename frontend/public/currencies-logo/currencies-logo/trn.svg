@@ -1,0 +1,22 @@
+<svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.785156" y="0.0644531" width="24" height="24" rx="12" fill="#0C0E22"/>
+<path d="M18.5033 3.85547H7.15527V7.77818H18.5033V3.85547Z" fill="url(#paint0_linear_4667_2883)"/>
+<path d="M12.776 8.4707C12.7389 8.4707 12.7032 8.4707 12.6661 8.47208V12.3179C12.7018 12.3165 12.7389 12.3151 12.776 12.3151C13.9101 12.3151 14.8327 13.2378 14.8327 14.3719C14.8327 15.506 13.9101 16.4301 12.776 16.4301C11.797 16.4301 10.9746 15.7408 10.7686 14.8223H6.89258C7.12187 17.8717 9.66744 20.2745 12.776 20.2745C15.8845 20.2745 18.6772 17.6315 18.6772 14.3719C18.6772 11.1124 16.0355 8.4707 12.776 8.4707Z" fill="url(#paint1_linear_4667_2883)"/>
+<path d="M18.5031 3.90847V7.77352C18.3438 7.74743 18.1805 7.73507 18.0129 7.73507C17.8454 7.73507 17.6669 7.7488 17.5008 7.77764C16.0015 8.02203 14.8523 9.3264 14.8523 10.8944C14.8523 11.169 14.888 11.4354 14.9539 11.6894C14.2797 11.4216 13.5465 11.2747 12.7776 11.2747C12.1721 11.2747 11.5872 11.3667 11.0366 11.5356C11.0174 11.3241 11.0078 11.1099 11.0078 10.8944C11.0078 9.774 11.2701 8.71541 11.7383 7.77764C12.8847 5.47371 15.2642 3.89062 18.0129 3.89062C18.1777 3.89062 18.3411 3.89612 18.5031 3.90847Z" fill="url(#paint2_linear_4667_2883)"/>
+<defs>
+<linearGradient id="paint0_linear_4667_2883" x1="7.15527" y1="5.81682" x2="18.5033" y2="5.81682" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F9FAFA"/>
+<stop offset="1" stop-color="#F9FAFA" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_4667_2883" x1="7.5568" y1="15.6381" x2="15.339" y2="9.58996" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F9FAFA"/>
+<stop offset="1" stop-color="#F9FAFA" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_4667_2883" x1="11.0078" y1="5.57058" x2="18.7229" y2="5.57058" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5669BE"/>
+<stop offset="0.293264" stop-color="#54A5D8"/>
+<stop offset="0.600964" stop-color="#68F8FC"/>
+<stop offset="1" stop-color="#FDACE1"/>
+</linearGradient>
+</defs>
+</svg>

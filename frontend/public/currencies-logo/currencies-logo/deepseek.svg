@@ -1,0 +1,15 @@
+<svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 12.0625C0 5.43508 5.37258 0.0625 12 0.0625V0.0625C18.6274 0.0625 24 5.43508 24 12.0625V12.0625C24 18.6899 18.6274 24.0625 12 24.0625V24.0625C5.37258 24.0625 0 18.6899 0 12.0625V12.0625Z" fill="black"/>
+<rect x="14.2422" y="4.07422" width="2.67773" height="7.49414" fill="white"/>
+<rect x="20.0439" y="10.0742" width="2.67773" height="7.49414" transform="rotate(60 20.0439 10.0742)" fill="white"/>
+<rect x="17.7979" y="18.0137" width="2.67773" height="7.49414" transform="rotate(120 17.7979 18.0137)" fill="white"/>
+<rect x="9.68066" y="20.0664" width="2.67773" height="7.49414" transform="rotate(-180 9.68066 20.0664)" fill="white"/>
+<rect x="3.86426" y="14.0586" width="2.67773" height="7.49414" transform="rotate(-120 3.86426 14.0586)" fill="white"/>
+<rect x="6.18066" y="6.07227" width="2.67773" height="7.49414" transform="rotate(-60 6.18066 6.07227)" fill="white"/>
+<circle cx="11.9248" cy="3.66699" r="1.37402" fill="white"/>
+<circle cx="11.9248" cy="20.458" r="1.37402" fill="white"/>
+<circle cx="19.2256" cy="7.82129" r="1.37402" fill="white"/>
+<circle cx="4.66211" cy="7.82129" r="1.37402" fill="white"/>
+<circle cx="4.66211" cy="16.3525" r="1.37402" fill="white"/>
+<circle cx="19.2803" cy="16.3525" r="1.37402" fill="white"/>
+</svg>

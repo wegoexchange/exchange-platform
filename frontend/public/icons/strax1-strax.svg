@@ -1,0 +1,18 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_720_17267)">
+<path d="M12 24C18.6276 24 24 18.6276 24 12C24 5.3724 18.6276 0 12 0C5.3724 0 0 5.3724 0 12C0 18.6276 5.3724 24 12 24Z" fill="#17141C"/>
+<path d="M13.1371 12.2296L17.0112 16.7396H14.2122L11.618 13.7491L7.36973 18H4.36328L20.3633 5L13.1371 12.2296ZM10.4108 12.3101L6.33306 7.52081H9.09776L11.3782 10.1856L19.5337 5L10.4108 12.3101Z" fill="url(#paint0_linear_720_17267)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_720_17267" x1="6.99513" y1="7.23035" x2="13.3918" y2="17.2444" gradientUnits="userSpaceOnUse">
+<stop stop-color="#38023B"/>
+<stop offset="0.331731" stop-color="#A288E3"/>
+<stop offset="0.586538" stop-color="#BBD5ED"/>
+<stop offset="0.798077" stop-color="#CEFDFF"/>
+<stop offset="1" stop-color="#CCFFCB"/>
+</linearGradient>
+<clipPath id="clip0_720_17267">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>

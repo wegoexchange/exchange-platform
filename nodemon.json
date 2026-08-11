@@ -1,0 +1,10 @@
+{
+  "watch": ["backend/server.js", "backend/src"],
+  "ext": "js",
+  "ignore": [
+    "backend/logs/**",
+    "backend/data/**",
+    "logs/**",
+    "*.log"
+  ]
+}

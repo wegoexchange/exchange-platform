@@ -1,0 +1,16 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3740_2292)">
+<circle cx="12" cy="12" r="12" fill="#15121D"/>
+<ellipse cx="11.8906" cy="12.0996" rx="5.47945" ry="5.54884" fill="url(#paint0_linear_3740_2292)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.21918 7.34735V15.717L11.2329 11.7479V3.37829L4.21918 7.34735ZM11.2329 3.12403L4 7.21712V15.841V16.0953L4.21918 15.9712L11.4521 11.8781V3.25426V3L11.2329 3.12403ZM12.7671 11.7479V3.37829L19.7808 7.34735V15.717L12.7671 11.7479ZM19.7808 15.9712L12.5479 11.8781V3.25426V3L12.7671 3.12403L20 7.21712V15.841V16.0953L19.7808 15.9712ZM4.69069 17.039L12.064 12.9095L19.2314 17.0391L12.0641 20.7514L4.69069 17.039ZM12.0655 12.655L19.4648 16.9182L19.6927 17.0494L19.4593 17.1703L12.0655 21L4.45762 17.1695L4.21914 17.0494L4.4522 16.9189L12.0655 12.655Z" fill="white"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_3740_2292" x1="11.8906" y1="6.55078" x2="11.8906" y2="17.6485" gradientUnits="userSpaceOnUse">
+<stop stop-color="#66FF66"/>
+<stop offset="1" stop-color="#50FFC9"/>
+</linearGradient>
+<clipPath id="clip0_3740_2292">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>

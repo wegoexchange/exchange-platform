@@ -1,0 +1,13 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.2 7.8L0 24V0H3V7.8H10.2ZM13.8 16.2H21V24H24V0L13.8 16.2Z" fill="url(#paint0_linear_4037_1918)"/>
+<defs>
+<linearGradient id="paint0_linear_4037_1918" x1="0.363025" y1="-0.386447" x2="25.0877" y2="22.8422" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFC4B0"/>
+<stop offset="0.12" stop-color="#F8B7B5"/>
+<stop offset="0.33" stop-color="#E795C2"/>
+<stop offset="0.61" stop-color="#CB5FD8"/>
+<stop offset="0.95" stop-color="#A414F5"/>
+<stop offset="1" stop-color="#9E08FA"/>
+</linearGradient>
+</defs>
+</svg>

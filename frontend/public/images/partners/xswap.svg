@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 64" role="img" aria-label="XSwap">
+  <rect width="180" height="64" rx="14" fill="none"/>
+  <path d="M20 17 48 47" stroke="#8B5CF6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M48 17 20 47" stroke="#22D3EE" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="20" cy="17" r="4" fill="#22D3EE"/>
+  <circle cx="48" cy="47" r="4" fill="#22D3EE"/>
+  <text x="66" y="40" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-.5">XSwap</text>
+</svg>

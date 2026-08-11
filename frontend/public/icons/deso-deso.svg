@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 0V5.99908L17.7896 14.7707L2 24H15.0097C19.1666 24 22.5335 21.0466 22.5335 17.4028V12.0019L2 0Z" fill="url(#paint0_linear_2486_3885)"/>
+<path d="M2 0L22.5335 12.0019V6.59716C22.5335 2.95339 19.1629 0 15.0097 0H2Z" fill="url(#paint1_linear_2486_3885)"/>
+<path d="M12.802 12.002L2 18.0011V24.0002L17.7896 14.7708L12.802 12.002Z" fill="url(#paint2_linear_2486_3885)"/>
+<defs>
+<linearGradient id="paint0_linear_2486_3885" x1="7.04766" y1="5.39739" x2="14.1897" y2="22.646" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0057FF"/>
+<stop offset="1" stop-color="#00A3FF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_2486_3885" x1="10.3981" y1="5.51935" x2="23.6843" y2="2.00978" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0283FF"/>
+<stop offset="1" stop-color="#01C2FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_2486_3885" x1="5.83179" y1="21.7774" x2="24.4394" y2="-2.91356" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0157FF"/>
+<stop offset="1" stop-color="#00FFFF"/>
+</linearGradient>
+</defs>
+</svg>

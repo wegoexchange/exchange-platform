@@ -1,0 +1,11 @@
+{
+  "watch": ["server.js", "src"],
+  "ext": "js,json",
+  "ignore": [
+    "logs/**",
+    "data/**",
+    "*.log",
+    "request-response.log",
+    "user-agents.log"
+  ]
+}

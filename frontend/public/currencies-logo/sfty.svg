@@ -1,0 +1,29 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2632_4497)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M20.2076 8.49344L12.4934 0.779297L4.7793 8.49344L8.67553 12.3897L4.7793 16.2859L12.4934 24.0001L20.2076 16.2859L16.3114 12.3897L20.2076 8.49344Z" fill="#8D490B"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M19.4283 7.71415L11.7141 0L4 7.71415L7.89623 11.6104L4 15.5066L11.7141 23.2208L19.4283 15.5066L15.5321 11.6104L19.4283 7.71415Z" fill="#FFEDC1"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M19.8179 8.10282L12.1038 0.388672L4.38965 8.10282L8.28588 11.999L4.38965 15.8953L12.1038 23.6094L19.8179 15.8953L15.9217 11.999L19.8179 8.10282Z" fill="url(#paint0_linear_2632_4497)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12.0013 2.72656L17.2751 8.00032L14.6382 10.6372L13.2606 9.25967L14.52 8.00032L12.0013 5.48161L9.48259 8.00032L17.2751 15.7928L12.0013 21.0665L6.72754 15.7928L9.16961 13.3507L10.5471 14.7282L9.48259 15.7928L12.0013 18.3115L14.52 15.7928L6.72754 8.00032L12.0013 2.72656Z" fill="#D09321"/>
+<g filter="url(#filter0_i_2632_4497)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12.2093 2.93555L17.4831 8.2093L14.8462 10.8462L13.4687 9.46866L14.728 8.2093L12.2093 5.6906L9.6906 8.2093L17.4831 16.0018L12.2093 21.2755L6.93555 16.0018L9.37761 13.5597L10.7551 14.9372L9.6906 16.0018L12.2093 18.5205L14.728 16.0018L6.93555 8.2093L12.2093 2.93555Z" fill="#34322F"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_2632_4497" x="6.93555" y="2.93555" width="10.5479" height="18.3398" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="0.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_2632_4497"/>
+</filter>
+<linearGradient id="paint0_linear_2632_4497" x1="12.1038" y1="0.388672" x2="12.1038" y2="23.6094" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFDC5A"/>
+<stop offset="1" stop-color="#E0A627"/>
+</linearGradient>
+<clipPath id="clip0_2632_4497">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>

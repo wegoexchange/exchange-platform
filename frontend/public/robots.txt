@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /swap/
+Disallow: /exchange/
+
+Sitemap: https://wego.exchange/sitemap.xml

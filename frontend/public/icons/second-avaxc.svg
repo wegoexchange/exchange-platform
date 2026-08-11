@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.8892 0H4.11082L2 3.17084L17.8311 20.6651H6.1161L10.971 15.3622L10.1794 14.5421L2 20.6651L4.00528 24H19.8364L21.7889 20.6651L5.90501 3.17084H17.7784L12.9235 8.58314L13.715 9.29385L22 3.17084L19.8892 0Z" fill="url(#paint0_radial_3978_1940)"/>
+<path d="M14.9288 4.31891H8.91293L11.9736 7.65376L14.9288 4.31891Z" fill="url(#paint1_radial_3978_1940)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.13858 0H19.8594L22 3.22408L13.6986 9.3753L12.8406 8.60287L17.6159 3.26531H6.06869L21.7835 20.6187L19.8089 24H4.03221L2 20.6115L10.1969 14.4593L11.0504 15.3459L6.27896 20.5714H17.6675L2.00323 3.2161L4.13858 0ZM4.1936 0.108844L2.13745 3.20567L17.9094 20.6803H6.03515L10.9042 15.3479L10.1859 14.6019L2.14067 20.6402L4.09039 23.8912H19.7499L21.6526 20.633L5.82627 3.15646H17.8563L12.9912 8.59441L13.7049 9.23694L21.8552 3.19769L19.8043 0.108844H4.1936ZM8.81181 4.29932H15.026L11.9734 7.75318L8.81181 4.29932ZM9.05604 4.40816L11.9721 7.59376L14.7876 4.40816H9.05604Z" fill="#08ED5B"/>
+<defs>
+<radialGradient id="paint0_radial_3978_1940" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(12 12) rotate(90) scale(12 10)">
+<stop stop-color="#00902B"/>
+<stop offset="1" stop-color="#00E25B"/>
+</radialGradient>
+<radialGradient id="paint1_radial_3978_1940" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(12 12) rotate(90) scale(12 10)">
+<stop stop-color="#00902B"/>
+<stop offset="1" stop-color="#00E25B"/>
+</radialGradient>
+</defs>
+</svg>

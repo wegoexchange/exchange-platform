@@ -1,0 +1,28 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M11.9439 16.2873H16.72L11.9451 8.01383V8.0148V3L21.3031 18.9497H11.9439V16.2873Z" fill="#0B76FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M11.9431 16.2873L11.9437 18.9497H2.58365L11.9419 3L11.9425 8.0148L11.9419 8.01383L7.16703 16.2873H11.9431Z" fill="#24C1FF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M11.944 10.0684V15.316L8.98303 15.3215L11.944 10.0684Z" fill="#39FFF2"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M11.9439 10.0684L14.9042 15.3215L11.9439 15.316V10.0684Z" fill="#00E2C2"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0.387064 8.44434L11.9439 13.2199V13.8881L0.387064 11.023V8.44434Z" fill="url(#paint0_linear)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M23.5 6.44141L11.9439 13.2196V13.4029L23.5 8.63502V6.44141Z" fill="url(#paint1_linear)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M23.4909 13.0289L11.9439 13.8877V13.6977L23.4909 10.832V13.0289Z" fill="url(#paint2_linear)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M23.5 8.72754L11.9439 13.4143V13.6977L23.5 10.7368V8.72754Z" fill="url(#paint3_linear)"/>
+<defs>
+<linearGradient id="paint0_linear" x1="0.387064" y1="11.1662" x2="8.46805" y2="11.1662" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint1_linear" x1="23.1342" y1="8.6397" x2="15.6808" y2="9.25569" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FD76FD" stop-opacity="0"/>
+<stop offset="1" stop-color="#FF51FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear" x1="23.023" y1="12.1897" x2="17.1434" y2="12.1897" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5300FF" stop-opacity="0"/>
+<stop offset="1" stop-color="#9D6EFF"/>
+</linearGradient>
+<linearGradient id="paint3_linear" x1="23.1494" y1="10.4874" x2="17.4663" y2="12.2144" gradientUnits="userSpaceOnUse">
+<stop stop-color="#AE60D6" stop-opacity="0"/>
+<stop offset="1" stop-color="#AB38E6"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" role="img" aria-label="SideShift.ai">
+  <rect width="260" height="64" rx="14" fill="none"/>
+  <path d="M34 12c8.6 0 15.2 5.4 17.8 12.2-10.3-1.5-18.6 3-24.9 13.4C22.6 44.7 17 49.5 10 52c7.2-14.9 15.2-27.6 24-40Z" fill="#F8FAFC"/>
+  <path d="M16 15c8.6 0 15.2 5.4 17.8 12.2-6.2-.8-11.8.6-16.7 4.3C14.2 25.6 13.8 20.1 16 15Z" fill="#F8FAFC"/>
+  <text x="66" y="41" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="500" letter-spacing="1.2">SIDESHIFT.AI</text>
+</svg>

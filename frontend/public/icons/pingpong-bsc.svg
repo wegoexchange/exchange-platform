@@ -1,0 +1,18 @@
+<svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_4770_2421)">
+<rect width="24" height="24" transform="translate(0 0.0644531)" fill="#F7E3C2"/>
+<rect x="7.58984" y="6.81445" width="4.42417" height="28.875" transform="rotate(41.7173 7.58984 6.81445)" fill="#ED5B42"/>
+<rect x="9.46484" y="11.3145" width="4.6233" height="28.875" transform="rotate(41.7173 9.46484 11.3145)" fill="#F2B984"/>
+<rect x="13.2148" y="13.9395" width="4.09813" height="28.875" transform="rotate(41.7173 13.2148 13.9395)" fill="#91ADAA"/>
+<circle cx="12.9375" cy="10.9395" r="7.875" fill="#3D3D3D"/>
+<circle cx="12.9377" cy="10.844" r="6.8186" fill="#91ADAA"/>
+<circle cx="13.6099" cy="10.3638" r="5.7622" fill="#ED5B42"/>
+<circle cx="14.7621" cy="9.78744" r="4.03354" fill="#F2B984"/>
+<path d="M18.1875 2.31445L18.4464 4.14769C18.7092 5.24696 19.5675 6.10525 20.6668 6.36802L22.5 6.62695L20.6668 6.88589C19.5675 7.14865 18.7092 8.00695 18.4464 9.10622L18.1875 10.9395L17.9286 9.10622C17.6658 8.00695 16.8075 7.14865 15.7082 6.88589L13.875 6.62695L15.7082 6.36802C16.8075 6.10525 17.6658 5.24696 17.9286 4.14769L18.1875 2.31445Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_4770_2421">
+<rect width="24" height="24" fill="white" transform="translate(0 0.0644531)"/>
+</clipPath>
+</defs>
+</svg>

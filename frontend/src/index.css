@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  min-height: 100%;
+  background: #071225;
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100%;
+  background: #071225;
+  color: #f8fafc;
+}
+
+#root {
+  min-height: 100%;
+}
+
+* {
+  transition-property: background-color, border-color, color, fill, stroke, box-shadow;
+  transition-duration: 180ms;
+}
+
+html.dark .bg-white,
+html.dark [class*="bg-[#FFFFFF]"],
+html.dark [class*="bg-[#ffffff]"] {
+  background-color: #0b1730 !important;
+}
+
+html.dark [class*="bg-[#F7F9FC]"],
+html.dark [class*="bg-[#F4F7FB]"],
+html.dark [class*="bg-[#F6F8FC]"],
+html.dark [class*="bg-[#F8FAFC]"],
+html.dark [class*="bg-[#fafcff]"],
+html.dark [class*="bg-[#fbfcff]"],
+html.dark [class*="bg-[#f8faff]"],
+html.dark [class*="bg-slate-50"],
+html.dark [class*="bg-gray-50"] {
+  background-color: #071225 !important;
+}
+
+html.dark [class*="bg-[#FBFCFF]"],
+html.dark [class*="bg-[#FCFDFF]"],
+html.dark [class*="bg-[#F8FBFF]"],
+html.dark [class*="bg-[#F7FAFF]"],
+html.dark [class*="bg-[#fbfcff]"],
+html.dark [class*="bg-[#fbfdff]"],
+html.dark [class*="bg-[#F3F7FC]"],
+html.dark [class*="bg-[#F6FAFE]"],
+html.dark [class*="bg-[#F1F5F9]"],
+html.dark [class*="bg-[#F1F6FC]"],
+html.dark [class*="bg-[#EFF6FF]"],
+html.dark [class*="bg-[#EEF4FF]"],
+html.dark [class*="bg-[#EEF3FA]"],
+html.dark [class*="bg-[#EEF2F7]"],
+html.dark [class*="bg-[#EAF1FB]"],
+html.dark [class*="bg-[#E2E8F0]"],
+html.dark [class*="bg-[#f8fbff]"],
+html.dark [class*="bg-[#f7faff]"],
+html.dark [class*="bg-[#f5f8ff]"],
+html.dark [class*="bg-[#f4f8ff]"],
+html.dark [class*="bg-[#f4f7ff]"],
+html.dark [class*="bg-[#eef5ff]"],
+html.dark [class*="bg-[#eef4ff]"],
+html.dark [class*="bg-[#edf1f8]"],
+html.dark [class*="bg-gray-100"],
+html.dark [class*="bg-slate-100"] {
+  background-color: #101d38 !important;
+}
+
+html.dark [class*="bg-[#FFE8AC]"],
+html.dark [class*="bg-orange-50"] {
+  background-color: #2a1d10 !important;
+}
+
+html.dark [class*="bg-red-50"] {
+  background-color: #2a1320 !important;
+}
+
+html.dark [class*="bg-[#F4FAF1]"],
+html.dark [class*="bg-[#DCFCE7]"] {
+  background-color: #10291f !important;
+}
+
+html.dark [class*="border-[#D"],
+html.dark [class*="border-[#E"],
+html.dark [class*="border-[#C"],
+html.dark [class*="border-blue-200"],
+html.dark [class*="border-orange-200"],
+html.dark [class*="border-red-200"],
+html.dark [class*="border-gray-"],
+html.dark [class*="border-slate-"] {
+  border-color: #22365c !important;
+}
+
+html.dark [class*="divide-[#E"],
+html.dark [class*="divide-[#e"],
+html.dark [class*="divide-gray-"],
+html.dark [class*="divide-slate-"] {
+  border-color: #22365c !important;
+}
+
+html.dark [class*="text-[#020617]"],
+html.dark [class*="text-[#071133]"],
+html.dark [class*="text-[#0d1735]"],
+html.dark [class*="text-[#0F172A]"],
+html.dark [class*="text-[#0f1735]"],
+html.dark [class*="text-[#11182f]"],
+html.dark [class*="text-[#334155]"],
+html.dark [class*="text-[#0f172a]"],
+html.dark [class*="text-[#0f172f]"],
+html.dark [class*="text-[#10182f]"],
+html.dark [class*="text-[#11182f]"],
+html.dark [class*="text-slate-900"],
+html.dark [class*="text-gray-900"] {
+  color: #f8fafc !important;
+}
+
+html.dark [class*="text-[#475569]"],
+html.dark [class*="text-[#4c648f]"],
+html.dark [class*="text-[#55698f]"],
+html.dark [class*="text-[#5c7098]"],
+html.dark [class*="text-[#5d7097]"],
+html.dark [class*="text-[#64748B]"],
+html.dark [class*="text-[#64748b]"],
+html.dark [class*="text-[#8CA0BA]"],
+html.dark [class*="text-[#94A3B8]"],
+html.dark [class*="text-[#47607D]"],
+html.dark [class*="text-[#5E7B55]"],
+html.dark [class*="text-[#51607a]"],
+html.dark [class*="text-[#5a6e94]"],
+html.dark [class*="text-[#5d7097]"],
+html.dark [class*="text-[#5c7098]"],
+html.dark [class*="text-[#64748b]"],
+html.dark [class*="text-[#8fa0b8]"],
+html.dark [class*="text-slate-500"],
+html.dark [class*="text-slate-600"],
+html.dark [class*="text-gray-500"],
+html.dark [class*="text-gray-600"] {
+  color: #a9b8d6 !important;
+}
+
+html.dark [class*="text-[#2563EB]"],
+html.dark [class*="text-[#2563ff]"],
+html.dark [class*="text-blue-600"] {
+  color: #7ca4ff !important;
+}
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+  color: #f8fafc;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #52678f;
+}
+
+html.dark option {
+  background-color: #0b1730;
+  color: #f8fafc;
+}
+
+html.dark [class*="shadow-"] {
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2) !important;
+}
+
+html.dark [class*="focus-within:bg-white"]:focus-within,
+html.dark [class*="focus:bg-white"]:focus {
+  background-color: #0f1b35 !important;
+}
+
+.partner-marquee-track {
+  animation: partner-marquee 28s linear infinite;
+}
+
+.partner-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.currency-selector-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #3b62a8 #0a142b;
+}
+
+.currency-selector-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.currency-selector-scroll::-webkit-scrollbar-track {
+  background: #0a142b;
+}
+
+.currency-selector-scroll::-webkit-scrollbar-thumb {
+  background: #314d80;
+  border-radius: 999px;
+}
+
+.currency-selector-scroll::-webkit-scrollbar-thumb:hover {
+  background: #4b71bb;
+}
+
+@keyframes partner-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
