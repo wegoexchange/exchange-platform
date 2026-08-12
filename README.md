@@ -74,3 +74,4 @@ npm run build
 - Serve both applications over HTTPS and restrict administrative endpoints.
 
 This repository is private and proprietary to WeGoExchange.
+"# wegoexchange-blockchain" 
